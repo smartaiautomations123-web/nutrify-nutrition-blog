@@ -59,7 +59,7 @@ No judgement here — if you're going to drink, a few habits make it safer and g
 1. **Eat something protein- and fibre-rich first.** Don't drink on a fully empty stomach; a small balanced meal slows absorption and steadies blood sugar.
 2. **Hydrate alongside.** Alternate each alcoholic drink with a glass of water to blunt dehydration and pace yourself.
 3. **Start with one and wait.** Because alcohol may hit harder on Mounjaro, see how a single drink feels before deciding on a second.
-4. **Skip the sugary, fizzy mixers.** Soda, tonic, energy drinks, and sweet cocktails are the worst for nausea and add empty calories — choose simpler, lower-sugar options.
+4. **Skip the sugary, fizzy mixers.** Soda, tonic, energy drinks, and sweet cocktails are the worst for nausea and add empty calories — choose simpler, lower-sugar options. For a full ranking of drinks, see the [best alcohol to drink on Mounjaro](/blog/best-alcohol-to-drink-on-mounjaro/), or our dedicated guide to [Mounjaro and wine](/blog/mounjaro-and-wine/) if that's your usual.
 5. **Be careful around dose-increase days.** Side effects often peak in the days after a dose goes up, so that's a poor time to drink.
 6. **Know your hypo signs.** If you're on insulin or a sulfonylurea, carry fast-acting glucose and don't rely on "feeling fine" — tell someone you're with.
 7. **Plan the food, not just the drinks.** Decide in advance how alcohol fits your day so it doesn't quietly blow your protein and calorie targets. Our [Mounjaro meal plan](/blog/mounjaro-meal-plan/) is a useful framework for building the rest of the day around it.
@@ -70,10 +70,10 @@ No judgement here — if you're going to drink, a few habits make it safer and g
 There's no official ban, and occasional moderate drinking is something many people do. But tirzepatide can make alcohol feel stronger and side effects worse, so go cautiously and check with your doctor or pharmacist, especially if you have diabetes, a pancreatitis history, or take other medicines.
 
 **Does alcohol make Mounjaro side effects worse?**
-Often, yes. Alcohol can worsen **nausea, reflux, and dehydration**, and on slowed digestion it tends to sit heavily. Sugary and fizzy drinks are usually the worst offenders. If you're in a nauseous phase or just after a dose increase, alcohol will likely amplify how rough you feel.
+Often, yes. Alcohol can worsen **nausea, reflux, and dehydration**, and on slowed digestion it tends to sit heavily. Sugary and fizzy drinks are usually the worst offenders. If you're in a nauseous phase or just after a dose increase, alcohol will likely amplify how rough you feel — see why a [Mounjaro hangover](/blog/mounjaro-hangover/) can feel especially rough, and how to recover.
 
 **Does alcohol stop weight loss on Mounjaro?**
-A single drink won't undo your progress, but alcohol is calorie-dense with no nutrition, pauses fat-burning while it's processed, and lowers your resolve around food. Against the smaller calorie budget Mounjaro creates, regular drinking can noticeably slow weight loss.
+A single drink won't undo your progress, but alcohol is calorie-dense with no nutrition, pauses fat-burning while it's processed, and lowers your resolve around food. Against the smaller calorie budget Mounjaro creates, regular drinking can noticeably slow weight loss. We cover this in depth in [does alcohol stop weight loss on Mounjaro?](/blog/does-alcohol-stop-weight-loss-on-mounjaro/)
 
 **Can alcohol cause low blood sugar on Mounjaro?**
 It can. Alcohol can lower blood sugar for hours afterward. Tirzepatide alone carries low hypo risk, but combined with insulin or a sulfonylurea, the risk rises — and hypo symptoms can be mistaken for drunkenness. Talk to your prescriber if this applies to you.
