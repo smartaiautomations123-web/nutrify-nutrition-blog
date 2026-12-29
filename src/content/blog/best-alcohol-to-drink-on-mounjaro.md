@@ -2,6 +2,7 @@
 title: "Best Alcohol to Drink on Mounjaro: Lower-Calorie, Gentler Picks"
 description: "The best alcohol to drink on Mounjaro ranked by calories, sugar, and nausea risk — why spirits with low-cal mixers beat beer and cocktails, plus what to skip."
 pubDate: 2026-06-18
+updatedDate: 2026-12-29
 heroImage: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=1200&q=80"
 ---
 
@@ -29,7 +30,7 @@ The catch is the mixer, not the spirit: the moment you switch to tonic, cola, le
 
 ### Good: dry wine, in a small measure
 
-A small (125ml) glass of **dry red or white wine** is around **90–110 calories** with relatively little sugar. It's sippable and easy to pace, which suits Mounjaro well. The danger is portion creep — a large 250ml pour is closer to **200+ calories**, and sweet or dessert wines climb higher. If wine is your drink, see our dedicated guide to [Mounjaro and wine](/blog/mounjaro-and-wine/) for measures and types.
+A small (125ml) glass of **dry red or white wine** is around **90–110 calories** with relatively little sugar. It's sippable and easy to pace, which suits Mounjaro well. The danger is portion creep — a large 250ml pour is closer to **200+ calories**, and sweet or dessert wines climb higher. See the wine section below for measures and types.
 
 ### Okay in moderation: light beer
 
@@ -38,6 +39,22 @@ A standard pint of regular lager is **180–250 calories** and carbonated, which
 ### Worst: cocktails, sweet/fizzy mixers, and dessert drinks
 
 This is the category to be most wary of. Cocktails with syrups, cream, or fruit juice can run **300–500+ calories** each, they're loaded with sugar, and the combination of sweetness and fizz is exactly what worsens **nausea and reflux** on tirzepatide. Alcopops, frozen cocktails, and sugary mixers belong here too. One of these can cost more calories than an entire Mounjaro-sized meal — see [foods to avoid on Mounjaro](/blog/foods-to-avoid-on-mounjaro/) for the same logic applied to food.
+
+## Wine on Mounjaro: calories, types and sensible pours
+
+- **Small glass (125ml):** roughly **90–110 calories** for dry wine.
+- **Medium glass (175ml):** roughly **125–160 calories** — the most common pub pour.
+- **Large glass (250ml):** roughly **180–230 calories** — effectively a third of a bottle.
+- **Sweet or dessert wine:** higher again, thanks to residual sugar.
+
+If you enjoy wine, the type matters too:
+
+- **Dry reds and whites** (e.g. a dry red, sauvignon blanc, pinot grigio) are lowest in sugar and the most sensible default.
+- **Sparkling wine** adds carbonation, which can worsen **bloating and reflux** on a slowed stomach — fine for some, queasy-making for others.
+- **Sweet, dessert, and fortified wines** (port, sweet riesling, moscato) carry the most sugar and calories — best treated as an occasional small pour.
+- **Lower-alcohol wines** (around 9–11% ABV) cut both the units and the calories per glass.
+
+Wine is acidic and can irritate the stomach, so it may make nausea or reflux worse. Measure a small 125ml glass, eat first, and choose dry over sweet and still over sparkling if nausea is a problem for you.
 
 ## How to drink your "best" choice more safely
 
